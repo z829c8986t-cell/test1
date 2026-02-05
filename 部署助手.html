@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>拖拽上传到 Vercel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .upload-area {
+            border: 3px dashed #667eea;
+            border-radius: 10px;
+            padding: 60px 20px;
+            text-align: center;
+            background: #f8f9ff;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .upload-area:hover {
+            background: #eef0ff;
+            border-color: #764ba2;
+        }
+        .upload-area.dragover {
+            background: #e0e7ff;
+            border-color: #764ba2;
+            transform: scale(1.02);
+        }
+        .instructions {
+            margin-top: 30px;
+            padding: 20px;
+            background: #fff3cd;
+            border-radius: 10px;
+            border-left: 4px solid #ffc107;
+        }
+        .instructions h3 {
+            margin-top: 0;
+            color: #856404;
+        }
+        .instructions ol {
+            color: #856404;
+        }
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+        }
+        .icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .path {
+            background: #e9ecef;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 运势抽签应用 - Vercel 部署助手</h1>
+
+        <div class="upload-area" id="dropZone">
+            <div class="icon">📁</div>
+            <h2>在 Vercel 中找不到上传按钮？</h2>
+            <p style="font-size: 18px; color: #666;">请按照下方步骤操作</p>
+        </div>
+
+        <div class="instructions">
+            <h3>📋 详细操作步骤：</h3>
+            <ol>
+                <li><strong>在浏览器中打开新标签页</strong></li>
+                <li><strong>在地址栏输入：</strong>
+                    <div class="path">vercel.com</div>
+                </li>
+                <li><strong>登录后，点击右上角的 "Add New..." 按钮</strong></li>
+                <li><strong>选择 "Project"</strong></li>
+                <li><strong>在打开的页面中：</strong>
+                    <ul>
+                        <li>如果看到 "Import Git Repository"，跳过它</li>
+                        <li>继续往下滚动页面</li>
+                        <li>找到 <strong>"Deploy from..."</strong> 或 <strong>"Browse"</strong> 按钮</li>
+                        <li>或者寻找可以拖拽文件的区域</li>
+                    </ul>
+                </li>
+                <li><strong>找到上传区域后：</strong>
+                    <ul>
+                        <li>打开文件夹：<code>D:\liyinhao\工作文件\My AI Project\fortune-draw\dist</code></li>
+                        <li>将 <strong>dist 文件夹</strong> 拖到 Vercel 页面上</li>
+                        <li>或点击 Browse 选择 dist 文件夹</li>
+                    </ul>
+                </li>
+                <li><strong>等待上传和部署</strong> (约30秒)</li>
+                <li><strong>复制生成的链接，分享给朋友！</strong></li>
+            </ol>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="https://vercel.com/new" target="_blank" class="button">
+                🌐 打开 Vercel 部署页面
+            </a>
+        </div>
+
+        <div style="margin-top: 30px; padding: 20px; background: #d1ecf1; border-radius: 10px; border-left: 4px solid #17a2b8;">
+            <h3 style="margin-top: 0; color: #0c5460;">💡 找不到上传按钮的替代方案：</h3>
+            <p style="color: #0c5460;">如果实在找不到，可以使用这个简单方法：</p>
+            <ol style="color: #0c5460;">
+                <li>打开命令提示符（CMD）</li>
+                <li>输入：<code>cd "D:\liyinhao\工作文件\My AI Project\fortune-draw"</code></li>
+                <li>输入：<code>npx serve dist</code></li>
+                <li>会显示一个本地地址（如 http://localhost:3000）</li>
+                <li>局域网内的朋友可以访问您的电脑 IP 地址 + 端口号</li>
+            </ol>
+            <p style="color: #0c5460;"><strong>注意：</strong> 这种方法只能在您电脑运行时使用，关机后就无法访问了。</p>
+        </div>
+    </div>
+
+    <script>
+        const dropZone = document.getElementById('dropZone');
+
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('dragover');
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('dragover');
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('dragover');
+            alert('⚠️ 请在 Vercel 网站上拖拽文件夹，不是在这个页面哦！\n\n点击下方按钮打开 Vercel 网站。');
+        });
+
+        dropZone.addEventListener('click', () => {
+            alert('💡 提示：\n\n1. 点击下方按钮打开 Vercel 网站\n2. 在 Vercel 页面中找到上传区域\n3. 拖拽 dist 文件夹到 Vercel 页面');
+        });
+    </script>
+</body>
+</html>

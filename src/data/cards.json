@@ -1,0 +1,1261 @@
+{
+  "cards": [
+    {
+      "id": 1,
+      "name": "鲤鱼跃龙门",
+      "level": "大吉",
+      "levelScore": 5,
+      "poem": {
+        "text": "好运连连挡不住，喜事临门笑开颜，心想事成梦成真，万事如意满堂天。"
+      },
+      "interpretation": "今日诸事皆宜，运势极佳，想做什么都能大获成功，成效颇高。是时候抓住机会，主动出击了！",
+      "metadata": {
+        "luckyColors": ["大红", "明黄"],
+        "luckyNumbers": [6, 8, 9, 66, 88, 99],
+        "luckyDirection": "全方位",
+        "suitable": "一切事皆宜",
+        "avoid": "犹豫不决、错失良机"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 5,
+        "love": 5,
+        "health": 5,
+        "study": 5,
+        "social": 5
+      }
+    },
+    {
+      "id": 2,
+      "name": "一帆风顺",
+      "level": "大吉",
+      "levelScore": 5,
+      "poem": {
+        "text": "风正一帆悬，乘风破浪行，前程似锦绣，扬帆万里程。"
+      },
+      "interpretation": "今日运势顺畅，无论做什么都能得心应手。工作进展顺利，人际关系和谐，是开展新计划的好时机。",
+      "metadata": {
+        "luckyColors": ["海蓝", "纯白"],
+        "luckyNumbers": [1, 3, 9, 18, 27, 36],
+        "luckyDirection": "东南",
+        "suitable": "签约、出行、合作",
+        "avoid": "固步自封"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 5,
+        "love": 4,
+        "health": 5,
+        "study": 5,
+        "social": 5
+      }
+    },
+    {
+      "id": 3,
+      "name": "锦上添花",
+      "level": "大吉",
+      "levelScore": 5,
+      "poem": {
+        "text": "锦绣前程展宏图，添花美事喜相迎，贵人相助步步高，财运亨通福满门。"
+      },
+      "interpretation": "好事成双，惊喜不断！今天特别适合表达想法、展示才华，会得到意想不到的认可和支持。",
+      "metadata": {
+        "luckyColors": ["金色", "玫红"],
+        "luckyNumbers": [2, 8, 16, 24, 32, 88],
+        "luckyDirection": "正东",
+        "suitable": "展示、提案、社交",
+        "avoid": "谦虚过度、隐藏实力"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 5,
+        "love": 5,
+        "health": 4,
+        "study": 5,
+        "social": 5
+      }
+    },
+    {
+      "id": 4,
+      "name": "紫气东来",
+      "level": "大吉",
+      "levelScore": 5,
+      "poem": {
+        "text": "紫气东来瑞气生，祥云缭绕福满庭，贵人提携前程锦，万事顺遂笑常开。"
+      },
+      "interpretation": "运势极佳，贵人运旺盛。今天遇到的每个人都可能成为你的助力，主动沟通交流会有意外收获。",
+      "metadata": {
+        "luckyColors": ["紫罗兰", "天蓝"],
+        "luckyNumbers": [3, 6, 9, 33, 66, 99],
+        "luckyDirection": "东方",
+        "suitable": "拜访、求助、合作",
+        "avoid": "孤军奋战"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 4,
+        "love": 5,
+        "health": 5,
+        "study": 4,
+        "social": 5
+      }
+    },
+    {
+      "id": 5,
+      "name": "春暖花开",
+      "level": "大吉",
+      "levelScore": 5,
+      "poem": {
+        "text": "春风送暖百花开，心情舒畅好运来，万物复苏生机盎，诸事皆顺笑颜开。"
+      },
+      "interpretation": "如沐春风的一天！心情愉悦，做什么都顺利。适合开启新项目，尝试新事物，一切都充满希望。",
+      "metadata": {
+        "luckyColors": ["嫩绿", "樱粉"],
+        "luckyNumbers": [5, 8, 13, 21, 34, 55],
+        "luckyDirection": "东南",
+        "suitable": "创新、启动、告白",
+        "avoid": "拖延、犹豫"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 4,
+        "love": 5,
+        "health": 5,
+        "study": 5,
+        "social": 5
+      }
+    },
+    {
+      "id": 6,
+      "name": "龙腾虎跃",
+      "level": "大吉",
+      "levelScore": 5,
+      "poem": {
+        "text": "龙腾四海志高远，虎跃山林气势雄，精神饱满力量足，一鼓作气创辉煌。"
+      },
+      "interpretation": "精力充沛，战斗力爆表！今天适合处理棘手问题，攻克难关，你的能力会得到充分发挥。",
+      "metadata": {
+        "luckyColors": ["朱红", "金橙"],
+        "luckyNumbers": [1, 6, 11, 16, 66, 88],
+        "luckyDirection": "正南",
+        "suitable": "挑战、攻坚、竞争",
+        "avoid": "畏缩不前"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 5,
+        "love": 4,
+        "health": 5,
+        "study": 5,
+        "social": 4
+      }
+    },
+    {
+      "id": 7,
+      "name": "花好月圆",
+      "level": "大吉",
+      "levelScore": 5,
+      "poem": {
+        "text": "花好月圆人团聚，美满幸福乐无边，情意浓浓暖人心，和谐相处福绵长。"
+      },
+      "interpretation": "人际关系和谐美满，特别适合情侣约会、朋友聚会。今天的社交活动会带来温暖和快乐。",
+      "metadata": {
+        "luckyColors": ["粉白", "银灰"],
+        "luckyNumbers": [2, 6, 8, 12, 16, 28],
+        "luckyDirection": "西北",
+        "suitable": "聚会、约会、和解",
+        "avoid": "独处、冷漠"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 4,
+        "love": 5,
+        "health": 5,
+        "study": 4,
+        "social": 5
+      }
+    },
+    {
+      "id": 8,
+      "name": "凤凰于飞",
+      "level": "大吉",
+      "levelScore": 5,
+      "poem": {
+        "text": "凤凰展翅冲云霄，于飞之志终成真，涅槃重生展新颜，前程似锦耀光芒。"
+      },
+      "interpretation": "突破瓶颈的绝佳时机！之前的努力即将开花结果，勇敢展翅高飞，迎接全新的自己。",
+      "metadata": {
+        "luckyColors": ["宝蓝", "鎏金"],
+        "luckyNumbers": [3, 9, 18, 27, 36, 99],
+        "luckyDirection": "正北",
+        "suitable": "转型、晋升、突破",
+        "avoid": "安于现状"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 5,
+        "love": 4,
+        "health": 4,
+        "study": 5,
+        "social": 5
+      }
+    },
+    {
+      "id": 9,
+      "name": "金榜题名",
+      "level": "大吉",
+      "levelScore": 5,
+      "poem": {
+        "text": "十年寒窗今朝显，金榜题名众人羡，实力才华终认可，扬眉吐气展宏图。"
+      },
+      "interpretation": "成就达成！你的努力和才华终于得到应有的认可。今天特别适合考试、面试、答辩等展示实力的场合。",
+      "metadata": {
+        "luckyColors": ["宝石红", "皇家蓝"],
+        "luckyNumbers": [1, 4, 7, 10, 14, 17],
+        "luckyDirection": "西南",
+        "suitable": "考试、面试、展示",
+        "avoid": "怯场、自我怀疑"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 4,
+        "love": 4,
+        "health": 4,
+        "study": 5,
+        "social": 5
+      }
+    },
+    {
+      "id": 10,
+      "name": "财源广进",
+      "level": "大吉",
+      "levelScore": 5,
+      "poem": {
+        "text": "财源滚滚如江水，广进四方聚宝盆，投资理财皆得利，富贵盈门乐陶陶。"
+      },
+      "interpretation": "财运亨通的一天！投资理财有眼光，谈判签约易成功。把握机会，财富自然来。",
+      "metadata": {
+        "luckyColors": ["土豪金", "祖母绿"],
+        "luckyNumbers": [8, 18, 28, 38, 68, 88],
+        "luckyDirection": "正西",
+        "suitable": "投资、谈判、交易",
+        "avoid": "挥霍、冲动消费"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 5,
+        "love": 4,
+        "health": 4,
+        "study": 4,
+        "social": 5
+      }
+    },
+    {
+      "id": 11,
+      "name": "春风得意",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "春风拂面花正开，得意之时莫忘形，稳中求进步步高，笑看云卷云舒时。"
+      },
+      "interpretation": "运势良好，事业有成，但需保持谦逊，稳扎稳打方能长久。今天适合推进工作，但要注意细节。",
+      "metadata": {
+        "luckyColors": ["浅蓝", "淡绿"],
+        "luckyNumbers": [3, 5, 7, 15, 25, 35],
+        "luckyDirection": "东南",
+        "suitable": "推进、合作、学习",
+        "avoid": "骄傲自满、冒进"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 4,
+        "love": 4,
+        "health": 4,
+        "study": 5,
+        "social": 4
+      }
+    },
+    {
+      "id": 12,
+      "name": "渐入佳境",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "渐入佳境事转好，耐心等待花自开，持之以恒终有果，守得云开见月明。"
+      },
+      "interpretation": "运势逐渐好转，虽然还没有到达巅峰，但正在向好的方向发展。保持耐心和努力，成功就在前方。",
+      "metadata": {
+        "luckyColors": ["淡粉", "浅紫"],
+        "luckyNumbers": [2, 6, 8, 16, 26, 36],
+        "luckyDirection": "东北",
+        "suitable": "学习、积累、规划",
+        "avoid": "急于求成"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 3,
+        "love": 4,
+        "health": 4,
+        "study": 5,
+        "social": 4
+      }
+    },
+    {
+      "id": 13,
+      "name": "如鱼得水",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "如鱼得水游自在，顺势而为事易成，天时地利人和聚，乘势而上展才华。"
+      },
+      "interpretation": "找到了适合自己的环境和节奏，做事得心应手。今天工作效率高，能在舒适的状态下完成任务。",
+      "metadata": {
+        "luckyColors": ["湖蓝", "青绿"],
+        "luckyNumbers": [4, 7, 9, 14, 19, 24],
+        "luckyDirection": "正北",
+        "suitable": "发挥专长、展示才能",
+        "avoid": "跨界冒险"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 4,
+        "love": 3,
+        "health": 4,
+        "study": 4,
+        "social": 4
+      }
+    },
+    {
+      "id": 14,
+      "name": "水到渠成",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "水到自然渠道成，功到自然成果显，莫急莫躁顺天意，瓜熟蒂落正当时。"
+      },
+      "interpretation": "之前的积累即将见到成果，不用刻意强求，顺其自然就能达成目标。保持平常心，好事自会到来。",
+      "metadata": {
+        "luckyColors": ["清水蓝", "米白"],
+        "luckyNumbers": [1, 5, 10, 15, 20, 50],
+        "luckyDirection": "西北",
+        "suitable": "收获、总结、验收",
+        "avoid": "操之过急"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 4,
+        "love": 4,
+        "health": 4,
+        "study": 4,
+        "social": 3
+      }
+    },
+    {
+      "id": 15,
+      "name": "喜上眉梢",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "喜鹊枝头报喜来，眉梢喜气乐开怀，小小惊喜暖人心，笑容满面度良辰。"
+      },
+      "interpretation": "会收到令人开心的小惊喜，可能是一句赞美、一个好消息，或是一份小礼物。保持愉快心情，好运连连。",
+      "metadata": {
+        "luckyColors": ["桃粉", "杏黄"],
+        "luckyNumbers": [2, 3, 5, 8, 13, 21],
+        "luckyDirection": "正东",
+        "suitable": "社交、庆祝、分享",
+        "avoid": "独自闷闷不乐"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 4,
+        "love": 5,
+        "health": 4,
+        "study": 3,
+        "social": 5
+      }
+    },
+    {
+      "id": 16,
+      "name": "柳暗花明",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "柳暗花明又一村，困境之后见光明，坚持不懈终有报，峰回路转露曙光。"
+      },
+      "interpretation": "之前遇到的困难开始出现转机，新的机会和方向逐渐明朗。保持乐观，好事即将发生。",
+      "metadata": {
+        "luckyColors": ["翠绿", "明黄"],
+        "luckyNumbers": [4, 6, 9, 12, 18, 24],
+        "luckyDirection": "南方",
+        "suitable": "转型、调整、探索",
+        "avoid": "放弃、灰心"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 3,
+        "love": 4,
+        "health": 4,
+        "study": 4,
+        "social": 4
+      }
+    },
+    {
+      "id": 17,
+      "name": "笑口常开",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "笑口常开福自来，开心快乐每一天，心宽体健人缘好，轻松愉悦度时光。"
+      },
+      "interpretation": "心情愉悦的一天，微笑会为你带来好运。今天特别适合处理人际关系，你的亲和力会让事情更顺利。",
+      "metadata": {
+        "luckyColors": ["阳光橙", "柠檬黄"],
+        "luckyNumbers": [3, 6, 9, 18, 27, 33],
+        "luckyDirection": "东南",
+        "suitable": "沟通、协调、服务",
+        "avoid": "板着脸、严肃过度"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 3,
+        "love": 4,
+        "health": 5,
+        "study": 3,
+        "social": 5
+      }
+    },
+    {
+      "id": 18,
+      "name": "蒸蒸日上",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "蒸蒸日上势正旺，向上发展不停歇，一步一个新台阶，前程光明路宽广。"
+      },
+      "interpretation": "事业和生活都在稳步上升，虽然速度不算快，但趋势很好。坚持当前的节奏，继续努力。",
+      "metadata": {
+        "luckyColors": ["橙红", "金黄"],
+        "luckyNumbers": [1, 3, 5, 7, 9, 11],
+        "luckyDirection": "正南",
+        "suitable": "进取、学习、提升",
+        "avoid": "停滞不前"
+      },
+      "fortuneScores": {
+        "career": 5,
+        "wealth": 4,
+        "love": 3,
+        "health": 4,
+        "study": 4,
+        "social": 4
+      }
+    },
+    {
+      "id": 19,
+      "name": "心想事成",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "心中所想终成真，愿望达成笑开颜，诚心祈愿有回应，美梦成真在今朝。"
+      },
+      "interpretation": "许下的愿望有很大概率实现，尤其是小愿望。今天适合明确目标，为梦想采取行动。",
+      "metadata": {
+        "luckyColors": ["星空紫", "梦幻粉"],
+        "luckyNumbers": [7, 11, 17, 21, 27, 33],
+        "luckyDirection": "东北",
+        "suitable": "许愿、规划、行动",
+        "avoid": "空想不做"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 4,
+        "love": 4,
+        "health": 4,
+        "study": 4,
+        "social": 4
+      }
+    },
+    {
+      "id": 20,
+      "name": "锦瑟年华",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "锦瑟无端五十弦，年华正好莫辜负，珍惜当下好时光，把握今朝创未来。"
+      },
+      "interpretation": "现在正是人生的好时光，适合珍惜当下，投资自己。今天做的事情会为未来打下良好基础。",
+      "metadata": {
+        "luckyColors": ["古典蓝", "雅致灰"],
+        "luckyNumbers": [5, 10, 15, 20, 25, 30],
+        "luckyDirection": "中央",
+        "suitable": "学习、投资自己、规划",
+        "avoid": "虚度光阴"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 4,
+        "love": 4,
+        "health": 4,
+        "study": 5,
+        "social": 3
+      }
+    },
+    {
+      "id": 21,
+      "name": "温故知新",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "温习旧识得新悟，故事重提有新解，回顾总结收获多，融会贯通智慧增。"
+      },
+      "interpretation": "今天适合复盘和总结，回顾过去的经验会有新的收获。整理思路，为下一步做准备。",
+      "metadata": {
+        "luckyColors": ["墨绿", "棕褐"],
+        "luckyNumbers": [2, 4, 8, 16, 24, 32],
+        "luckyDirection": "西南",
+        "suitable": "复盘、总结、整理",
+        "avoid": "盲目前进"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 3,
+        "love": 3,
+        "health": 4,
+        "study": 5,
+        "social": 3
+      }
+    },
+    {
+      "id": 22,
+      "name": "和风细雨",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "和风拂面心舒畅，细雨润物细无声，温柔以待人事物，从容不迫度良辰。"
+      },
+      "interpretation": "今天适合用温和的方式处理问题，以柔克刚效果更好。保持温柔和耐心，会有意想不到的收获。",
+      "metadata": {
+        "luckyColors": ["雾霾蓝", "烟雨灰"],
+        "luckyNumbers": [3, 6, 12, 18, 24, 30],
+        "luckyDirection": "东方",
+        "suitable": "沟通、协商、关怀",
+        "avoid": "强硬、对抗"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 5,
+        "health": 4,
+        "study": 4,
+        "social": 4
+      }
+    },
+    {
+      "id": 23,
+      "name": "星光璀璨",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "星光点点耀夜空，璀璨光芒照前程，小小成就值得赞，自信满满向前行。"
+      },
+      "interpretation": "你的努力开始被看见，虽然不是大成就，但每一点进步都值得肯定。保持自信，继续闪耀。",
+      "metadata": {
+        "luckyColors": ["星辰银", "深空蓝"],
+        "luckyNumbers": [7, 14, 21, 28, 35, 42],
+        "luckyDirection": "正北",
+        "suitable": "展示、分享、表达",
+        "avoid": "妄自菲薄"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 3,
+        "love": 4,
+        "health": 4,
+        "study": 4,
+        "social": 4
+      }
+    },
+    {
+      "id": 24,
+      "name": "细水长流",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "细水长流润无声，滴水穿石见功深，耐心积累不浮躁，终成大器待时机。"
+      },
+      "interpretation": "今天适合做需要耐心的长期工作，不求速成，但求稳健。小小的积累会带来大大的改变。",
+      "metadata": {
+        "luckyColors": ["清泉蓝", "竹叶青"],
+        "luckyNumbers": [1, 2, 4, 8, 16, 32],
+        "luckyDirection": "西北",
+        "suitable": "积累、储蓄、学习",
+        "avoid": "急功近利"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 4,
+        "love": 4,
+        "health": 4,
+        "study": 4,
+        "social": 3
+      }
+    },
+    {
+      "id": 25,
+      "name": "知行合一",
+      "level": "中吉",
+      "levelScore": 4,
+      "poem": {
+        "text": "知而后行力量大，行而知之悟更深，理论实践相结合，学以致用展才华。"
+      },
+      "interpretation": "今天适合把学到的知识付诸实践，理论与实际结合会有很好的效果。行动起来，验证你的想法。",
+      "metadata": {
+        "luckyColors": ["智慧蓝", "行动橙"],
+        "luckyNumbers": [5, 9, 13, 17, 21, 25],
+        "luckyDirection": "正东",
+        "suitable": "实践、应用、执行",
+        "avoid": "纸上谈兵"
+      },
+      "fortuneScores": {
+        "career": 4,
+        "wealth": 4,
+        "love": 3,
+        "health": 4,
+        "study": 5,
+        "social": 3
+      }
+    },
+    {
+      "id": 26,
+      "name": "稳中有进",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "稳扎稳打不求快，细水长流终成海，脚踏实地向前行，步步为营创未来。"
+      },
+      "interpretation": "今日运势平稳，适合做一些扎实的基础工作。虽然没有大的突破，但只要坚持努力，必定有所收获。",
+      "metadata": {
+        "luckyColors": ["米白", "浅灰"],
+        "luckyNumbers": [4, 7, 10, 14, 17, 20],
+        "luckyDirection": "西北",
+        "suitable": "整理、总结、规划",
+        "avoid": "冒险、激进"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 4,
+        "study": 3,
+        "social": 3
+      }
+    },
+    {
+      "id": 27,
+      "name": "守得云开",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "云雾虽重终会散，守得云开月明时，坚持不懈是正道，柳暗花明又一村。"
+      },
+      "interpretation": "目前可能遇到一些小困难，但只要保持积极心态，困难终会过去。坚持就是胜利。",
+      "metadata": {
+        "luckyColors": ["淡黄", "浅橙"],
+        "luckyNumbers": [5, 8, 11, 15, 18, 21],
+        "luckyDirection": "南方",
+        "suitable": "坚持、等待、调整",
+        "avoid": "放弃、消极"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 2,
+        "love": 3,
+        "health": 3,
+        "study": 3,
+        "social": 3
+      }
+    },
+    {
+      "id": 28,
+      "name": "小有所成",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "小小成就莫轻看，积少成多汇成川，今日收获虽不大，点滴进步亦可喜。"
+      },
+      "interpretation": "会有一些小成就，虽然不算惊艳，但也值得庆祝。认可自己的进步，保持积极心态。",
+      "metadata": {
+        "luckyColors": ["淡绿", "浅蓝"],
+        "luckyNumbers": [2, 5, 8, 12, 15, 18],
+        "luckyDirection": "东南",
+        "suitable": "完成小目标、庆祝",
+        "avoid": "好高骛远"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 3,
+        "study": 4,
+        "social": 3
+      }
+    },
+    {
+      "id": 29,
+      "name": "平稳安康",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "平安顺遂是福气，稳定安康最珍贵，没有波澜也是好，珍惜平淡好时光。"
+      },
+      "interpretation": "平平淡淡的一天，没有惊喜也没有意外。珍惜这份平稳，好好休息调整，为未来蓄力。",
+      "metadata": {
+        "luckyColors": ["象牙白", "暖灰"],
+        "luckyNumbers": [1, 4, 7, 10, 13, 16],
+        "luckyDirection": "中央",
+        "suitable": "休息、调整、保养",
+        "avoid": "折腾、冒险"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 4,
+        "study": 3,
+        "social": 2
+      }
+    },
+    {
+      "id": 30,
+      "name": "静候佳音",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "静心等待不焦虑，佳音到来有时日，耐心守候机会至，水到渠成自然成。"
+      },
+      "interpretation": "期待的好消息还需要一些时间，保持耐心等待。今天适合做好准备工作，不必过于着急。",
+      "metadata": {
+        "luckyColors": ["宁静蓝", "温柔灰"],
+        "luckyNumbers": [3, 6, 9, 12, 15, 18],
+        "luckyDirection": "北方",
+        "suitable": "等待、准备、调整",
+        "avoid": "催促、焦虑"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 3,
+        "study": 3,
+        "social": 3
+      }
+    },
+    {
+      "id": 31,
+      "name": "循序渐进",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "循序渐进不急躁，一步一印稳当当，欲速则不达真理，慢工出细活可期。"
+      },
+      "interpretation": "今天适合按部就班地完成任务，不要想着一步登天。踏实做好每一步，结果自然不会差。",
+      "metadata": {
+        "luckyColors": ["稳重棕", "沉静绿"],
+        "luckyNumbers": [2, 4, 6, 8, 10, 12],
+        "luckyDirection": "西南",
+        "suitable": "按计划执行、细致工作",
+        "avoid": "跳步、急躁"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 3,
+        "study": 4,
+        "social": 3
+      }
+    },
+    {
+      "id": 32,
+      "name": "厚积薄发",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "厚积之后必薄发，积累功夫不白费，今日虽平淡如常，来日定能展宏图。"
+      },
+      "interpretation": "现在是积累的时期，虽然看不到明显成效，但这些努力会在未来开花结果。继续加油。",
+      "metadata": {
+        "luckyColors": ["深蓝", "棕褐"],
+        "luckyNumbers": [3, 7, 11, 15, 19, 23],
+        "luckyDirection": "正北",
+        "suitable": "学习、积累、沉淀",
+        "avoid": "求快速回报"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 2,
+        "love": 3,
+        "health": 3,
+        "study": 4,
+        "social": 3
+      }
+    },
+    {
+      "id": 33,
+      "name": "知足常乐",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "知足常乐心宽广，不贪不求自安详，珍惜拥有的一切，简单生活也幸福。"
+      },
+      "interpretation": "今天适合珍惜当下拥有的，不必强求太多。保持感恩的心，会发现生活中的小美好。",
+      "metadata": {
+        "luckyColors": ["暖黄", "柔橙"],
+        "luckyNumbers": [5, 10, 15, 20, 25, 30],
+        "luckyDirection": "东方",
+        "suitable": "感恩、珍惜、休息",
+        "avoid": "贪心、攀比"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 4,
+        "health": 4,
+        "study": 3,
+        "social": 3
+      }
+    },
+    {
+      "id": 34,
+      "name": "宁静致远",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "宁静方能致远方，心平气和思路清，静下心来做事情，沉着冷静见成效。"
+      },
+      "interpretation": "今天适合静下心来思考和工作，避免浮躁。保持内心平静，会有更好的工作效率。",
+      "metadata": {
+        "luckyColors": ["静谧蓝", "禅意灰"],
+        "luckyNumbers": [1, 3, 5, 7, 9, 11],
+        "luckyDirection": "西北",
+        "suitable": "思考、冥想、深度工作",
+        "avoid": "浮躁、喧闹"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 4,
+        "study": 4,
+        "social": 2
+      }
+    },
+    {
+      "id": 35,
+      "name": "温馨如意",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "温馨时刻暖人心，如意之事常相伴，小确幸中见美好，平凡日子也动人。"
+      },
+      "interpretation": "今天会有一些温暖的小瞬间，让你感到生活的美好。珍惜这些温馨时刻，它们会带来好心情。",
+      "metadata": {
+        "luckyColors": ["奶茶色", "杏仁白"],
+        "luckyNumbers": [2, 6, 10, 14, 18, 22],
+        "luckyDirection": "正南",
+        "suitable": "陪伴家人、享受生活",
+        "avoid": "忽视身边人"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 4,
+        "health": 3,
+        "study": 3,
+        "social": 3
+      }
+    },
+    {
+      "id": 36,
+      "name": "日积月累",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "日积月累见功夫，点点滴滴汇成河，今日虽无大收获，积累之功不可少。"
+      },
+      "interpretation": "今天的努力看似微不足道，但每一天的积累都很重要。坚持下去，量变终会引起质变。",
+      "metadata": {
+        "luckyColors": ["泥土黄", "草木绿"],
+        "luckyNumbers": [4, 8, 12, 16, 20, 24],
+        "luckyDirection": "东北",
+        "suitable": "坚持日常、打卡学习",
+        "avoid": "三天打鱼两天晒网"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 3,
+        "study": 4,
+        "social": 3
+      }
+    },
+    {
+      "id": 37,
+      "name": "安然自若",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "安然自若心态好，不慌不忙从容度，沉稳应对各种事，内心平和福自来。"
+      },
+      "interpretation": "保持淡定从容的心态，以不变应万变。今天遇到的问题都不算大，沉着应对就能解决。",
+      "metadata": {
+        "luckyColors": ["淡青", "素雅灰"],
+        "luckyNumbers": [3, 5, 9, 13, 17, 21],
+        "luckyDirection": "西方",
+        "suitable": "冷静处理、从容应对",
+        "avoid": "慌乱、急躁"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 4,
+        "study": 3,
+        "social": 3
+      }
+    },
+    {
+      "id": 38,
+      "name": "清风明月",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "清风徐来心舒畅，明月皎皎照前方，心境澄明思路清，简单生活也惬意。"
+      },
+      "interpretation": "心情愉悦，思路清晰。今天适合做需要清醒头脑的工作，也适合享受简单的快乐。",
+      "metadata": {
+        "luckyColors": ["月白", "风青"],
+        "luckyNumbers": [1, 6, 11, 16, 21, 26],
+        "luckyDirection": "东方",
+        "suitable": "思考、创作、放松",
+        "avoid": "过度劳累"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 4,
+        "study": 3,
+        "social": 3
+      }
+    },
+    {
+      "id": 39,
+      "name": "勤能补拙",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "勤奋可以补不足，笨鸟先飞终有成，努力付出必回报，持之以恒见真章。"
+      },
+      "interpretation": "今天可能会遇到一些挑战，但只要勤奋努力，就能弥补不足。多花些时间和精力，问题都能解决。",
+      "metadata": {
+        "luckyColors": ["实干蓝", "朴素灰"],
+        "luckyNumbers": [2, 5, 7, 11, 14, 17],
+        "luckyDirection": "西南",
+        "suitable": "努力工作、勤奋学习",
+        "avoid": "懒惰、投机取巧"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 3,
+        "study": 4,
+        "social": 3
+      }
+    },
+    {
+      "id": 40,
+      "name": "顺其自然",
+      "level": "小吉",
+      "levelScore": 3,
+      "poem": {
+        "text": "顺其自然是智慧，强求不得反生烦，放下执念心自在，随遇而安也是福。"
+      },
+      "interpretation": "今天不要过于执着，有些事情顺其自然反而更好。放松心态，接受当下的状态。",
+      "metadata": {
+        "luckyColors": ["自然绿", "大地棕"],
+        "luckyNumbers": [3, 6, 9, 12, 15, 18],
+        "luckyDirection": "中央",
+        "suitable": "放松、接纳、顺应",
+        "avoid": "强求、执着"
+      },
+      "fortuneScores": {
+        "career": 3,
+        "wealth": 3,
+        "love": 3,
+        "health": 3,
+        "study": 3,
+        "social": 3
+      }
+    },
+    {
+      "id": 41,
+      "name": "波澜不惊",
+      "level": "平",
+      "levelScore": 2,
+      "poem": {
+        "text": "平平淡淡是真味，波澜不惊度此生，顺其自然随遇安，静待花开终有时。"
+      },
+      "interpretation": "今日运势平稳，没有大起大落。保持平常心，专注于当下的事情，不要期待太多惊喜，也不必担心意外。",
+      "metadata": {
+        "luckyColors": ["灰色", "米色"],
+        "luckyNumbers": [2, 5, 9, 12, 15, 18],
+        "luckyDirection": "中央",
+        "suitable": "日常工作、休息",
+        "avoid": "冒险决策"
+      },
+      "fortuneScores": {
+        "career": 2,
+        "wealth": 2,
+        "love": 2,
+        "health": 3,
+        "study": 2,
+        "social": 2
+      }
+    },
+    {
+      "id": 42,
+      "name": "静待花开",
+      "level": "平",
+      "levelScore": 2,
+      "poem": {
+        "text": "静心等待是智慧，花开自有花开时，耐心蓄力待时机，厚积薄发终有日。"
+      },
+      "interpretation": "今天不是行动的好时机，适合观察和思考。不要急于做出重大决定，给自己一些时间沉淀和准备。",
+      "metadata": {
+        "luckyColors": ["深蓝", "墨绿"],
+        "luckyNumbers": [3, 7, 12, 17, 22, 27],
+        "luckyDirection": "北方",
+        "suitable": "思考、规划、休息",
+        "avoid": "冲动行事"
+      },
+      "fortuneScores": {
+        "career": 2,
+        "wealth": 2,
+        "love": 2,
+        "health": 2,
+        "study": 3,
+        "social": 2
+      }
+    },
+    {
+      "id": 43,
+      "name": "平淡是福",
+      "level": "平",
+      "levelScore": 2,
+      "poem": {
+        "text": "平淡日子最真实，简单生活是幸福，不求轰轰烈烈，但求平平安安。"
+      },
+      "interpretation": "平凡的一天，没有特别的事情发生。珍惜这份平淡，有时候平稳就是最好的状态。",
+      "metadata": {
+        "luckyColors": ["淡褐", "浅卡其"],
+        "luckyNumbers": [1, 4, 8, 12, 16, 20],
+        "luckyDirection": "西方",
+        "suitable": "日常事务、休息",
+        "avoid": "期待过高"
+      },
+      "fortuneScores": {
+        "career": 2,
+        "wealth": 2,
+        "love": 2,
+        "health": 3,
+        "study": 2,
+        "social": 2
+      }
+    },
+    {
+      "id": 44,
+      "name": "岁月静好",
+      "level": "平",
+      "levelScore": 2,
+      "poem": {
+        "text": "岁月静好不惊扰，安稳度日也是好，平凡之中见真情，简单生活有滋味。"
+      },
+      "interpretation": "今天适合享受安静的时光，不必追求太多。珍惜眼前的平静，这也是一种幸福。",
+      "metadata": {
+        "luckyColors": ["素灰", "淡白"],
+        "luckyNumbers": [2, 6, 10, 14, 18, 22],
+        "luckyDirection": "中央",
+        "suitable": "独处、阅读、休息",
+        "avoid": "喧闹、折腾"
+      },
+      "fortuneScores": {
+        "career": 2,
+        "wealth": 2,
+        "love": 2,
+        "health": 3,
+        "study": 2,
+        "social": 2
+      }
+    },
+    {
+      "id": 45,
+      "name": "不疾不徐",
+      "level": "平",
+      "levelScore": 2,
+      "poem": {
+        "text": "不急不慢自己的步调，不疾不徐从容走，保持节奏不慌乱，按部就班度今朝。"
+      },
+      "interpretation": "保持自己的节奏，不要被外界影响。今天适合按照计划行事，不必求快也不能太慢。",
+      "metadata": {
+        "luckyColors": ["中性灰", "平稳蓝"],
+        "luckyNumbers": [3, 6, 9, 12, 15, 18],
+        "luckyDirection": "东北",
+        "suitable": "按计划执行、保持节奏",
+        "avoid": "被打乱节奏"
+      },
+      "fortuneScores": {
+        "career": 2,
+        "wealth": 2,
+        "love": 2,
+        "health": 2,
+        "study": 2,
+        "social": 2
+      }
+    },
+    {
+      "id": 46,
+      "name": "随遇而安",
+      "level": "平",
+      "levelScore": 2,
+      "poem": {
+        "text": "随遇而安心自在，不强求来不抗拒，接纳当下的一切，平和心态度日子。"
+      },
+      "interpretation": "今天适合接受现状，不必强求改变。保持平和的心态，接纳发生的一切。",
+      "metadata": {
+        "luckyColors": ["浅土黄", "淡青灰"],
+        "luckyNumbers": [4, 7, 11, 14, 18, 21],
+        "luckyDirection": "南方",
+        "suitable": "接纳、顺应、平常心",
+        "avoid": "强求、抗拒"
+      },
+      "fortuneScores": {
+        "career": 2,
+        "wealth": 2,
+        "love": 2,
+        "health": 2,
+        "study": 2,
+        "social": 2
+      }
+    },
+    {
+      "id": 47,
+      "name": "淡定从容",
+      "level": "平",
+      "levelScore": 2,
+      "poem": {
+        "text": "淡定从容是修养，不慌不忙心不乱，无论顺逆皆泰然，沉着应对每一天。"
+      },
+      "interpretation": "保持淡定的心态面对今天。没有什么大事发生，也没有什么需要特别担心的。",
+      "metadata": {
+        "luckyColors": ["淡雅灰", "素净白"],
+        "luckyNumbers": [1, 5, 10, 15, 20, 25],
+        "luckyDirection": "西北",
+        "suitable": "平常心对待、淡定处理",
+        "avoid": "情绪波动"
+      },
+      "fortuneScores": {
+        "career": 2,
+        "wealth": 2,
+        "love": 2,
+        "health": 3,
+        "study": 2,
+        "social": 2
+      }
+    },
+    {
+      "id": 48,
+      "name": "云淡风轻",
+      "level": "平",
+      "levelScore": 2,
+      "poem": {
+        "text": "云淡风轻好时节，心境平和无烦恼，放空自己歇一歇，养精蓄锐为明天。"
+      },
+      "interpretation": "适合放松休息的一天，不必强求什么成果。给自己一些喘息的空间，养精蓄锐。",
+      "metadata": {
+        "luckyColors": ["云白", "风灰"],
+        "luckyNumbers": [2, 4, 8, 11, 15, 19],
+        "luckyDirection": "东方",
+        "suitable": "放松、休息、调整",
+        "avoid": "过度劳累"
+      },
+      "fortuneScores": {
+        "career": 2,
+        "wealth": 2,
+        "love": 2,
+        "health": 3,
+        "study": 2,
+        "social": 2
+      }
+    },
+    {
+      "id": 49,
+      "name": "谨慎为上",
+      "level": "小凶",
+      "levelScore": 1,
+      "poem": {
+        "text": "前路坎坷莫心急，稳中求进方为上，谨言慎行待时机，否极泰来终有时。"
+      },
+      "interpretation": "今日运势略有波折，不宜冒进。保持谨慎，多思考再行动，避免冲动决策。困难是暂时的，调整心态就能度过。",
+      "metadata": {
+        "luckyColors": ["暗红", "灰褐"],
+        "luckyNumbers": [4, 6, 13, 17, 22, 26],
+        "luckyDirection": "西南",
+        "suitable": "谨慎、观察、保守",
+        "avoid": "冒险、投资、争执"
+      },
+      "fortuneScores": {
+        "career": 2,
+        "wealth": 1,
+        "love": 2,
+        "health": 2,
+        "study": 2,
+        "social": 1
+      }
+    },
+    {
+      "id": 50,
+      "name": "三思后行",
+      "level": "小凶",
+      "levelScore": 1,
+      "poem": {
+        "text": "三思而后行动，慎重方能无忧，急躁易生波折，沉稳度过难关。"
+      },
+      "interpretation": "今天需要格外小心，做任何决定前都要三思而后行。避免与人争执，保持低调，静待时机转好。记住，谨慎不是胆小，而是智慧。",
+      "metadata": {
+        "luckyColors": ["深灰", "黑色"],
+        "luckyNumbers": [1, 4, 7, 13, 19, 22],
+        "luckyDirection": "西方",
+        "suitable": "反思、调整、休息",
+        "avoid": "冲动、冒险、争执"
+      },
+      "fortuneScores": {
+        "career": 1,
+        "wealth": 1,
+        "love": 2,
+        "health": 2,
+        "study": 2,
+        "social": 1
+      }
+    }
+  ],
+  "distribution": {
+    "大吉": 10,
+    "中吉": 15,
+    "小吉": 15,
+    "平": 8,
+    "小凶": 2
+  }
+}
